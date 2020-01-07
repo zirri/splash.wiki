@@ -8,13 +8,14 @@
 * 
 ## Valid API endpoints:
 
-| ENDPOINT| METHOD| BODY|REPLY|
-| --- | --- | --- | --- |
-| /api/user/<user_id> | GET |  | JSON with information on spesific user |
-| /api/user/ | POST| JSON with information on new user | JSON with information and user_id new user  |
-| /api/user/<user_id>  | PUT | JSON with all information incl. updated information on user  | JSON with updated user  |
-| /api/waterusage/user/<user_id> | GET |  | JSON with information on water consumption per user per room per source |
-| /api/waterusage/metering/<meter_id> | POST| JSON with water_meter_id, amount and timestamp | statuscode |
-| /api/session | POST | email, password | new token |
+| ENDPOINT| METHOD| HEADER | REQUEST BODY|REPLY|
+| --- | --- | --- | --- | --- |
+| /api/user/<user_id> | GET | | | JSON with information on spesific user |
+| /api/user/ | POST| | JSON with information on new user | JSON with information and user_id new user  |
+| /api/user/<user_id>  | PUT | | JSON with all information incl. updated information on user  | JSON with updated user  |
+| /api/waterusage/user/<user_id> | GET | | | JSON with information on water consumption per user per room per source |
+| /api/waterusage/metering/<meter_id> | POST | | JSON with water_meter_id, amount and timestamp | statuscode |
+| /api/session | POST | | email, password | new token |
+| /api/session | GET | x-auth-token=<jwt> | | reply are/are not auth
 | /api/watermeters/user/<user_id> (not implemented yet) | | | |
 
