@@ -16,6 +16,6 @@
 | /api/waterusage/user/<user_id> | GET | | | JSON with information on water consumption per user per room per source |
 | /api/waterusage/metering/<meter_id> | POST | | JSON with water_meter_id, amount and timestamp | statuscode |
 | /api/session | POST | | email, password | new token |
-| /api/session | GET | x-auth-token=<jwt> | | reply are/are not authenticated
+| /api/session | GET | x-auth-token=<json_web_token> | | reply are/are not authenticated
 | /api/watermeters/user/<user_id> (not implemented yet) | | | |
 
