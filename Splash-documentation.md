@@ -16,4 +16,5 @@
 | /api/waterusage/user/<user_id> | GET |  | JSON with information on water consumption per user per room per source |
 | /api/waterusage/metering/<meter_id> | POST| JSON with water_meter_id, amount and timestamp | statuscode |
 | /api/session (not implemented yet) | | | |
+| /api/watermeters/user/<user_id> (not implemented yet) | | | |
 
