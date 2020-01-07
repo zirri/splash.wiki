@@ -15,6 +15,6 @@
 | /api/user/<user_id>  | PUT | JSON with all information incl. updated information on user  | JSON with updated user  |
 | /api/waterusage/user/<user_id> | GET |  | JSON with information on water consumption per user per room per source |
 | /api/waterusage/metering/<meter_id> | POST| JSON with water_meter_id, amount and timestamp | statuscode |
-| /api/session (not implemented yet) | | | |
+| /api/session | POST | email, password | new token |
 | /api/watermeters/user/<user_id> (not implemented yet) | | | |
 
