@@ -5,7 +5,11 @@
 * Database: postgres (satt opp fra Heroku)
 
 # API
-* 
+* Requests which results in errors will return statuscode >=400 and an object with key error. 
+Example:
+`fetch(`${API_URL}/user/aaaa  //invalid endpoint
+
+//=> {"error":"Validation of user id failed: \"userid\" must be a number"}`
 ## Valid API endpoints:
 
 | ENDPOINT| METHOD| HEADER | REQUEST BODY|REPLY|
