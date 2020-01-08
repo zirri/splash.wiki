@@ -20,4 +20,5 @@ Example:
 | /api/session | POST | | email, password | new token |
 | /api/session | GET | x-auth-token=<json_web_token> | | reply are/are not authenticated
 | /api/watermeters/user/<user_id> (not implemented yet) | | | |
+| /api/facts/ (not implemented yet) | | | |
 
