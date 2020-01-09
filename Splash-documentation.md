@@ -1,13 +1,14 @@
 # General info
 * Git repo: https://github.com/zirri/splash
 * Heroku: academy-splash
-* Nettside: [link til app page](https://academy-splash.herokuapp.com)
+* Nettside: [https://academy-splash.herokuapp.com](https://academy-splash.herokuapp.com)
 * Database: postgres (satt opp fra Heroku)
 
 # API
-* Requests which results in errors will return statuscode >=400 and an object with key error. 
+* Requests which results in errors will return statuscode >=400 and an object with key 'error'. 
 Example:
 ``fetch(`${API_URL}/user/aaaa => {"error":"Validation of user id failed: \"userid\" must be a number"}``
+
 ## Valid API endpoints:
 
 | ENDPOINT| METHOD| HEADER | REQUEST BODY|REPLY|
@@ -18,7 +19,8 @@ Example:
 | /api/waterusage/user/<user_id> | GET | | | JSON with information on water consumption per user per room per source |
 | /api/waterusage/metering/<meter_id> | POST | | JSON with water_meter_id, amount and timestamp | statuscode |
 | /api/session | POST | | email, password | new token |
-| /api/session | GET | x-auth-token=<json_web_token> | | reply are/are not authenticated
+| /api/session | GET | x-auth-token=<json_web_token> | | reply are/are not authenticated |
+| /api/session (not implemented yet) | DELETE | | | |
 | /api/watermeters/user/<user_id> (not implemented yet) | | | |
 | /api/facts/ (not implemented yet) | | | |
 
