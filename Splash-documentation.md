@@ -20,7 +20,7 @@ Example:
 | /api/waterusage/metering/<meter_id> | POST | | JSON with water_meter_id, amount and timestamp | statuscode |
 | /api/session | POST | | email, password | new token |
 | /api/session | GET | x-auth-token=<json_web_token> | | reply are/are not authenticated |
-| /api/session (not implemented yet) | DELETE | | | |
-| /api/watermeters/ (not implemented yet) | | | |
-| /api/facts/ (not implemented yet) | | | |
+| /api/session (not implemented yet) | DELETE |x-auth-token=<json_web_token>| | |
+| /api/watermeters/ (not implemented yet) |  | x-auth-token=<json_web_token>| |
+| /api/facts/ (not implemented yet) | | x-auth-token=<json_web_token> | |
 
