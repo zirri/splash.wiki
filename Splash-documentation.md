@@ -21,6 +21,6 @@ Example:
 | /api/session | POST | | email, password | new token |
 | /api/session | GET | x-auth-token=<json_web_token> | | reply are/are not authenticated |
 | /api/session (not implemented yet) | DELETE |x-auth-token=<json_web_token>| | |
-| /api/watermeters/ (not implemented yet) |  | x-auth-token=<json_web_token>| |
-| /api/facts/ (not implemented yet) | | x-auth-token=<json_web_token> | |
+| /api/watermeters/ (not implemented yet) | POST | x-auth-token=<json_web_token>| |
+| /api/facts/ (not implemented yet) | GET | x-auth-token=<json_web_token> | |
 
