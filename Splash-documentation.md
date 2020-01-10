@@ -3,6 +3,7 @@
 * Heroku: academy-splash
 * Nettside: [https://academy-splash.herokuapp.com](https://academy-splash.herokuapp.com)
 * Database: postgres (satt opp fra Heroku)
+* Testing framwork: JEST
 
 # API
 * Requests which results in errors will return statuscode >=400 and an object with key 'error'. 
