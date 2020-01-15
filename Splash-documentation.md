@@ -14,7 +14,7 @@ Example:
 ## Valid API endpoints:
 
 | ENDPOINT| METHOD| HEADER | REQUEST BODY|REPLY|
-| --- | --- | --- | --- | --- |
+| --- | --- | --- | ------ | ------ |
 | /api/user/ | GET | x-auth-token=<json_web_token> | | JSON {userId, email, fullName, location, noInHoushold} |
 | /api/user/ | POST| | JSON {email, password, fullName, location, noInHoushold} | JSON {userId, email, password, fullName, location, noInHoushold} |
 | /api/user/ (NOT IMPLEMENTED)| PUT |x-auth-token=<json_web_token>  | JSON with information on user to be updated | JSON with updated user  |
