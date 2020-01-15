@@ -22,7 +22,6 @@ Example:
 | /api/waterusage/today | GET |x-auth-token=<json_web_token>  | | JSON with information on water consumption per user per room per source today |
 | /api/waterusage/metering/<meter_id> | POST | | JSON with water_meter_id, amount and timestamp | statuscode |
 | /api/watermeters/ (not implemented yet) | GET | x-auth-token=<json_web_token>| JSON with all watermeters for user |
-| /api/watermeters/ (not implemented yet) | POST | x-auth-token=<json_web_token>| Connect watermeter to user/room/source |
 | /api/session | POST | | email, password | new token |
 | /api/session | GET | x-auth-token=<json_web_token> | | reply are/are not authenticated |
 | /api/session (not implemented yet) | DELETE |x-auth-token=<json_web_token> | | |
