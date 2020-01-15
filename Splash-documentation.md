@@ -15,8 +15,8 @@ Example:
 
 | ENDPOINT| METHOD| HEADER | REQUEST BODY|REPLY|
 | --- | --- | --- | --- | --- |
-| /api/user/ | GET | x-auth-token=<json_web_token> | | JSON {userId,email,fullName,location,noInHoushold} |
-| /api/user/ | POST| | JSON {email,password,fullName,location,noInHoushold} | JSON {userId, email,password,fullName,location,noInHoushold} |
+| /api/user/ | GET | x-auth-token=<json_web_token> | | JSON {userId, email, fullName, location, noInHoushold} |
+| /api/user/ | POST| | JSON {email, password, fullName, location, noInHoushold} | JSON {userId, email, password, fullName, location, noInHoushold} |
 | /api/user/ (NOT IMPLEMENTED)| PUT |x-auth-token=<json_web_token>  | JSON with information on user to be updated | JSON with updated user  |
 | /api/waterusage/all | GET |x-auth-token=<json_web_token>  | | JSON [{userId, room, source, meterId, timestamp, amount}] array with water consumption per user per room per source all time |
 | /api/waterusage/thisweek | GET |x-auth-token=<json_web_token>  | | JSON [{userId, room, source, meterId, timestamp, amount}] array with water consumption per user per room per source since last monday|
